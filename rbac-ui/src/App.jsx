@@ -48,8 +48,7 @@ function App() {
                 ={["ADMIN"]} />
             }>
             <Route
-              path="/admin
-                          "
+              path="/admin"
               element={<AdminDashboard />} />
           </Route >
 
